@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import { Router, Route } from 'svelte-routing';
   import AppHeader from './AppHeader.svelte';
+  import PageTitle from './PageTitle.svelte';
   import { navigationStore } from '../../stores/navigation';
   import { AuthService } from '../../services/authService';
   import { authStore } from '../../stores/auth';
@@ -39,6 +40,7 @@
 </script>
 
 <Router>
+  <PageTitle />
   <div class="app">
     <AppHeader />
 

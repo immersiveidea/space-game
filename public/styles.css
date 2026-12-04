@@ -1491,3 +1491,15 @@ body {
         align-items: center;
     }
 }
+
+/* Static SEO landing in index.html (replaced when Svelte mounts) */
+.seo-landing {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: var(--space-xl) var(--space-md);
+    color: var(--color-text-secondary);
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+.seo-landing h1, .seo-landing h2, .seo-landing h3 { color: var(--color-text-primary); }
+.seo-landing a { color: var(--color-secondary); }

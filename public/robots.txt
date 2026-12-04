@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /editor
+Disallow: /profile
+Disallow: /settings
+
+Sitemap: https://www.flatearthdefense.com/sitemap.xml

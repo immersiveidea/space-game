@@ -37,7 +37,7 @@
   <header class="app-header" id="appHeader">
     <div class="header-content">
       <div class="header-left">
-        <h1 class="app-title">Space Combat VR</h1>
+        <h1 class="app-title">Flat Earth Defense</h1>
       </div>
       <nav class="header-nav">
         {#if !isQuestBrowser}

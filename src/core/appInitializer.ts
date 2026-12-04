@@ -68,6 +68,7 @@ function mountAppAndCreateMain(MainConstructor: MainClass): void {
     log.info('[Main] Mounting Svelte app');
     const appElement = document.getElementById('app');
     if (appElement) {
+        appElement.replaceChildren(); // remove static SEO landing from index.html
         mount(App, { target: appElement });
         log.info('[Main] Svelte app mounted successfully');
 

@@ -4,13 +4,20 @@
     <meta charset="UTF-8" />
     <meta content="width=device-width, initial-scale=1, height=device-height" name="viewport">
     <link href="/styles.css" rel="stylesheet">
-    <title>Space Game</title>
-    <meta name="application-name" content="Flat Earth Defense Space Shooter">
-    <meta name="description" content="WebXR space shooter game built with BabylonJS for VR headsets">
-    <meta property="og:url" content="https://www.flatearthdefense.com">
+    <title>Flat Earth Defense – Free WebXR VR Space Shooter for Meta Quest &amp; Browser</title>
+    <meta name="application-name" content="Flat Earth Defense">
+    <meta name="description" content="Pilot a starship through asteroid fields in this free sci-fi VR space shooter. Play instantly in your Meta Quest browser or on desktop – no install, no download.">
+    <link rel="canonical" href="https://www.flatearthdefense.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Flat Earth Defense">
+    <meta property="og:title" content="Flat Earth Defense – Free VR Space Shooter">
+    <meta property="og:description" content="Pilot a starship through asteroid fields. Play free in your Meta Quest browser or on desktop – no install required.">
+    <meta property="og:url" content="https://www.flatearthdefense.com/">
     <meta property="og:image" content="https://www.flatearthdefense.com/og-image.png">
-      <meta name="zesty-verify" content="xcg9p8h3awcaqo6wzpajab9zi9iqklph">
-    <meta name="keywords" content="webxr, vr, space, game, babylonjs, metaverse">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="zesty-verify" content="xcg9p8h3awcaqo6wzpajab9zi9iqklph">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -24,13 +31,67 @@
         }
       });
     </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flat Earth Defense",
+          "url": "https://www.flatearthdefense.com/"
+        },
+        {
+          "@type": "VideoGame",
+          "name": "Flat Earth Defense",
+          "url": "https://www.flatearthdefense.com/",
+          "image": "https://www.flatearthdefense.com/og-image.png",
+          "description": "A free browser-based WebXR space shooter. Pilot a ship through asteroid fields in a Meta Quest headset or on desktop, no install required.",
+          "genre": ["Arcade", "Space Shooter", "Virtual Reality"],
+          "gamePlatform": ["Web Browser", "Meta Quest", "WebXR"],
+          "operatingSystem": "Any",
+          "applicationCategory": "GameApplication",
+          "playMode": "SinglePlayer",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <!-- BabylonJS Canvas (fixed background) -->
     <canvas id="gameCanvas"></canvas>
 
     <!-- Svelte App Mount Point -->
-    <div id="app"></div>
+    <div id="app">
+      <!-- Static, crawlable landing content. Svelte clears #app on mount (appInitializer.ts). -->
+      <main class="seo-landing">
+        <h1>Flat Earth Defense</h1>
+        <p>A free sci-fi arcade space shooter you play right in your browser. Pilot a starship
+          through asteroid fields, manage fuel, ammo and hull integrity, and make it back to base.
+          Built with WebXR for Meta Quest headsets, and playable on desktop too.</p>
+        <h2>How to play on Meta Quest</h2>
+        <ol>
+          <li>Open the Meta Quest Browser in your headset.</li>
+          <li>Go to www.flatearthdefense.com.</li>
+          <li>Pick a mission and press Play Level.</li>
+        </ol>
+        <h2>Missions</h2>
+        <p>Start with Rookie Training, then unlock harder missions like Asteroid Mania,
+          Deep Space Patrol, Enemy Territory, The Gauntlet and the Final Challenge.</p>
+        <h2>FAQ</h2>
+        <h3>Do I need to install anything?</h3>
+        <p>No. The game runs in any modern WebXR-capable browser. There is no download or app store install.</p>
+        <h3>Is it free?</h3>
+        <p>Yes, Flat Earth Defense is free to play.</p>
+        <h3>Is this about flat earth theories?</h3>
+        <p>No. It is a science-fiction arcade game. The name is just the name of the game.</p>
+        <nav>
+          <a href="/">Play</a> · <a href="/leaderboard">Leaderboard</a> · <a href="/controls">Controls</a>
+        </nav>
+      </main>
+    </div>
 
     <!-- Main TypeScript Entry Point -->
     <script type="module" src="/src/main.ts"></script>
